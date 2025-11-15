@@ -150,4 +150,4 @@ Your project is complete when:
 - ✅ All TODO items are implemented
 - ✅ Frontend builds without errors
 - ✅ App is successfully deployed to GitHub Pages
-- ✅ All features work as expected
+- ✅ All features work as expected.
